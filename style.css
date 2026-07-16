@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+/* Header */
+.header {
+    height: 80px;
+    background-color: #101820;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+}
+
+.logo h2 {
+    color: white;
+    font-size: 25px;
+}
+.logo h2:hover{
+    color: #f5a623;
+}
+.logo span {
+    color: #f5a623;
+}
+
+.navbar {
+    display: flex;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    margin-left: 40px;
+}
+
+.navbar a:hover {
+    color: #f5a623;
+}
+
+
+/* Join Button */
+.join-btn {
+    background-color: #f5a623;
+    color: #101820;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.join-btn:hover{
+    background-color: #24ab41;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    background-color: #182630;
+    display: flex;
+    align-items: center;
+    padding: 60px;
+    background-image: url("sport.png");
+    background-size: cover;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+
+/* Small Heading */
+.hero-small {
+    color: #f5a623;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #f5a623;
+}
+
+.hero-text {
+    color: #dddddd;
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+
+/* Buttons */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-btn1 {
+    background-color: #f5a623;
+    color: #101820;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero-btn2 {
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+
+.hero-btn1:hover{
+    background-color: #ffc04d;
+}
+
+.hero-btn2:hover {
+    background-color: white;
+    color: #101820;
+}
