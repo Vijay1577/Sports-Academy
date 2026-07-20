@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Sports - Elite Sports Academy</title>
+
+    <style>
+
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #101820;
+        }
+
+
+        /* Header */
+        .header {
+            height: 80px;
+            background-color: #101820;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 60px;
+        }
+
+        .logo h2 {
+            color: white;
+            font-size: 25px;
+        }
+
+        .logo span {
+            color: #f5a623;
+        }
+
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            margin-left: 40px;
+        }
+
+        .navbar a:hover {
+            color: #f5a623;
+        }
+
+
+        /* Join Button */
+        .join-btn {
+            background-color: #f5a623;
+            color: #101820;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .join-btn:hover {
+            background-color: #ffc04d;
+        }
+
+
+        .page-banner{
+            background-color: #1c1c1c;
+            color: #f4f4f4;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .page-banner h1{
+                color: #f5a623;
+                font-size: 36px;
+                margin-bottom: 10px;
+        }
+        .page-banner p{
+                font-size: 13px;
+                color: #bbbbbb;
+                font-weight: bold;
+        }
+
+
+        .sports {
+            padding: 70px 60px;
+            text-align: center;
+        }
+
+        .small-title {
+            color: #f5a623;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .section-heading {
+            font-size: 36px;
+            margin-bottom: 40px;
+        }
+
+        .sports-container {
+            display: flex;
+            justify-content: center;
+        }
+
+        .sport-card {
+            width: 250px;
+            background-color: white;
+            padding: 30px 20px;
+            margin: 10px;
+            text-align: left;
+            border-bottom: 4px solid #f5a623;
+            box-shadow: 0 0 10px #cccccc;
+        }
+
+        .sport-card h3 {
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .sport-card p {
+            color: #666666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .sport-card a {
+            color: #f5a623;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .sport-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .footer {
+            background-color: #101820;
+            color: white;
+            padding: 30px 60px;
+            text-align: center;
+        }
+
+        .footer-logo h2 {
+            margin-bottom: 10px;
+        }
+
+        .footer-logo span {
+            color: #f5a623;
+        }
+
+        .footer-logo p {
+            color: #cccccc;
+            margin-bottom: 20px;
+        }
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            <h2>THALAPATHY<span>SPORTS</span></h2>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="sport.html">Sports</a>
+            <a href="training.html">Training</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="contact.html" class="join-btn">
+            Join Academy
+        </a>
+
+    </header>
+
+
+    
+    <section class="page-banner">
+
+        <h1>Our Sports</h1>
+
+        <p>Home / Our Sports</p>
+
+    </section>
+
+
+   
+    <section class="sports">
+
+        <p class="small-title">
+            CHOOSE YOUR SPORT
+        </p>
+
+        <h2 class="section-heading">
+            Train. Compete. Achieve.
+        </h2>
+
+
+        <div class="sports-container">
+
+
+            <!-- Cricket -->
+            <div class="sport-card">
+
+                <h3>Cricket</h3>
+
+                <p>
+                    Improve your batting, bowling and fielding skills
+                    with structured cricket training.
+                </p>
+
+                <a href="contact.html">Join Training</a>
+
+            </div>
+
+
+            <!-- Football -->
+            <div class="sport-card">
+
+                <h3>Football</h3>
+
+                <p>
+                    Develop your speed, passing, shooting and teamwork
+                    through regular football practice.
+                </p>
+
+                <a href="contact.html">Join Training</a>
+
+            </div>
+
+
+            <!-- Badminton -->
+            <div class="sport-card">
+
+                <h3>Badminton</h3>
+
+                <p>
+                    Build your speed, accuracy and technique with
+                    focused badminton coaching.
+                </p>
+
+                <a href="contact.html">Join Training</a>
+
+            </div>
+
+
+            <!-- Basketball -->
+            <div class="sport-card">
+
+                <h3>Basketball</h3>
+
+                <p>
+                    Improve your dribbling, shooting and team
+                    coordination with basketball training.
+                </p>
+
+                <a href="contact.html">Join Training</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+
+            <h2>THALAPATHY<span>SPORTS</span></h2>
+
+            <p>
+                Train Hard. Play Strong. Become a Champion.
+            </p>
+
+        </div>
+
+        <p>
+            &copy; 2026 Thalapathy Sports Academy. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
